@@ -1,0 +1,206 @@
+body{
+    margin: 0;
+    background-image: url("../Images/oboiBlack.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+header{
+    width: 90%;
+    height: 80px;
+    background: rgb(81, 78, 66);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.map{
+    width: 100px;
+    height: auto;
+    filter: brightness(0);
+}
+.logo{
+    width: 100px;
+    height: auto;
+    filter: brightness(0);
+}
+
+a{
+    text-decoration: none;
+}
+
+a, p, button, h1, h2, h3{
+    font-family: "Oswald", cursive;
+}
+
+nav{
+    display: flex; 
+    gap: 20px; 
+}
+
+nav > a{
+    color: #000000;
+    font-size: 20px;
+    font-weight: 300;
+    position: relative;
+    left: 110px;
+}
+
+.header-right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-map-btn{
+    color: #000000;
+    background: transparent;
+    border: 1px solid rgb(0, 0, 0);
+    padding: 15px 25px;
+    display: inline-flex;
+    position: relative;
+    left: 230px;
+}
+
+.header-map-ru{
+    color: #000000;
+    background: transparent;
+    border: 1px solid rgb(0, 0, 0);
+    padding: 15px 10px;
+    display: inline-flex;
+    position: relative;
+    left: 70px;
+    font-weight: 500;
+}
+
+.header-map-ru:hover{
+    background-color: rgb(56, 32, 32);
+    transition: all 0.3s ease;
+}
+.header-map-btn:hover{
+    background-color: rgb(56, 32, 32);
+    transition: all 0.3s ease;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05); 
+  border: 1px solid #2c2c2c;
+  width: 1200px;
+  /* Скругление углов */
+  border-radius: 16px;
+  /* Самое важное: размытие того, что ПОД карточкой */
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px);
+  padding: 10px 20px;
+  color: rgb(243, 243, 191);
+  position:relative;
+  left: 50px;
+  top: -30px;
+}
+
+.card blockquote{
+    border-left: 4px solid #3f3e2f;
+    padding-left: 20px;
+    margin: 20px 0;
+}
+
+.sec1{
+    width: 100%;
+    height: 60vh; 
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   color: #424230;
+}
+
+h1{
+    font-size: 80px;
+    color: #4e4e39;
+    margin: 0;
+    font-weight: 900;
+}
+
+.sec1 > p{
+    font-size: 18px;
+    color: #4e4e39;
+    font-weight: 100;
+    letter-spacing: 2px;
+
+}
+
+a:hover,
+button:hover,
+textarea:hover{
+    transform: scale(1.2);
+}
+
+.sec3{
+    background-image: url("../Images/oboiBlack2.jpg");
+      /* 2. Самое важное: растягивает картинку на весь блок, обрезая лишнее, но сохраняя пропорции */
+    
+    /* 3. Центрирует картинку, чтобы "самое вкусное" было посередине */
+    background-position: center; 
+    
+    /* 4. Запрещает размножение картинки (убирает швы/заломы) */
+    background-repeat: no-repeat;
+    
+    /* 6. Минимальная высота во весь экран */
+    min-height: 100vh;
+    background-size: cover;  
+}
+.video-sec {
+    display: flex;
+    align-items: center;    /* Центрируем всё по горизонтали */
+}
+
+.video-sec iframe {
+    width: 1000px;
+    height: 600px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    position: relative;
+    left: 230px;
+    top: 80px;
+}
+
+
+/* Правила для экранов УЖЕ 768px (планшеты и телефоны) */
+@media (max-width: 768px) {
+    
+    /* Шапка: перестраиваем в колонку */
+    header {
+        flex-direction: column; 
+        padding: 15px;
+        gap: 15px;
+    }
+
+    /* Меню: ссылки друг под другом */
+    nav {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 10px;
+    }
+
+    /* Кнопки тем: делаем их широкими для пальца */
+    .theme-btn {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        margin: 5px 0;
+    }
+
+    /* Видео: растягиваем на всю ширину */
+    .video-sec iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9; /* Сохраняем пропорции */
+    }
+
+    /* Текст: чуть крупнее для чтения с телефона */
+    h1 { font-size: 24px; }
+    p { font-size: 16px; line-height: 1.6; }
+}
